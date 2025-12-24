@@ -1,0 +1,7 @@
+{
+  "name": "Cosmic Psychedelic Tree",
+  "description": "An interactive 3D Christmas tree created from particles and user images, set in a mesmerizing interstellar environment.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
